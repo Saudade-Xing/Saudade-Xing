@@ -60,8 +60,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Saudade-Xing&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f2027&title_color=c9a96a&icon_color=7fb3c8&text_color=f5f0e6" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saudade-Xing&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f2027&title_color=c9a96a&text_color=f5f0e6" height="165" />
+<img src="https://streak-stats.demolab.com/?user=Saudade-Xing&theme=tokyonight&hide_border=true&background=0F2027&ring=C9A96A&fire=C9A96A&currStreakLabel=C9A96A" height="180" />
 
 </div>
 
