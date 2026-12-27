@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Saudade&fontSize=72&fontColor=f5f0e6&fontAlignY=38&desc=Naval%20Architecture%20%26%20Ocean%20Engineering&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Saudade&fontSize=72&fontColor=f5f0e6&fontAlignY=40" width="100%" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=2C5364&center=true&vCenter=true&width=640&lines=%E8%88%B9%E8%88%B6%E6%8E%A8%E8%BF%9B+%C2%B7+%E4%BB%BF%E7%94%9F%E6%8E%A8%E8%BF%9B+%C2%B7+%E7%BB%93%E6%9E%84%E4%BB%BF%E7%9C%9F;%E6%8A%8A%E8%88%B9%E5%BC%80%E5%90%91%E6%9B%B4%E8%BF%9C%E7%9A%84%E5%9C%B0%E6%96%B9;%E4%B9%9F%E6%8A%8A%E7%90%83%E6%89%93%E5%88%B0%E8%AF%A5%E8%90%BD%E7%9A%84%E7%82%B9%E4%B8%8A)](https://github.com/Saudade-Xing)
 
